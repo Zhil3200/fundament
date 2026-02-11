@@ -1,0 +1,31 @@
+:root {
+  --color-white: #ffffff;
+  --color-dark: #0d3962;
+  --color-text: #134c80;
+  --color-text-gray: #a2b7d2;
+
+  --color-accent: #dd5a35;
+  --color-accent-light: #FFE9E2;
+  --color-accent-hover: #ff734b;
+
+  --color-gray: #E7E7EF;
+  --color-input-bg: #F6F7F9;
+
+  --border: var(--border-width-m) solid var(--color-gray);
+
+  --border-width: 1px;
+
+  --border-radius-l: 24px;
+  --border-radius-s: 16px;
+
+  --font-family-base: 'Manrope';
+
+  --container-width: #{fluid-to-laptop(
+      $container-desktop-width,
+      $container-laptop-width
+    )};
+  --container-padding-x: #{fluid(20, 10)};
+  --container-padding-y: #{fluid(60, 30)};
+
+  --transition-duration: 0.2s;
+}
