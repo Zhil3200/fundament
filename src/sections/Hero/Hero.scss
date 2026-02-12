@@ -1,3 +1,91 @@
 .hero {
-  padding-block: 50px;
+  position: relative;
+  padding: 40px var(--container-padding-y);
+  background-color: var(--color-input-bg);
+  border-radius: var(--border-radius-l);
+  overflow: hidden;
+
+  &::before,
+  &::after {
+    @include square(961px);
+
+    content: "";
+    position: absolute;
+    display: block;
+    border-radius: 100%;
+    filter: blur(200px);
+    pointer-events: none;
+  }
+
+  &::before {
+    background: rgba(221, 90, 53, 0.15);
+    left: -614px;
+    top: -670px;
+  }
+
+  &::after {
+    background: rgba(221, 90, 53, 0.15);
+    bottom: -680px;
+    right: -770px;
+  }
+
+  &__inner {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding-block: var(--container-padding-y);
+
+    @include laptop-above {
+      display: grid;
+      grid-template-columns: 1fr fluid-to-laptop(600, 400);
+      justify-content: space-between;
+      align-items: center;
+    }
+  }
+
+  &__info {
+    @include laptop {
+      text-align: center;
+    }
+  }
+
+  &__title {
+    margin-bottom: 30px;
+  }
+
+  &__subtitle {
+    margin-bottom: 50px;
+    font-size: 20px;
+  }
+
+  &__actions {
+    display: flex;
+    gap: 30px;
+
+    @include laptop {
+      justify-content: center;
+    }
+  }
+
+  &__image {
+    justify-self: center;
+  }
+
+  &__features {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding-top: 40px;
+    border-top: var(--border);
+  }
+
+  &__feature {
+    &:not(:first-child) {
+      padding-left: 30px;
+    }
+
+    &:not(:last-child) {
+      padding-right: 30px;
+      border-right: var(--border);
+    }
+  }
 }

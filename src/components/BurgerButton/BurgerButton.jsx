@@ -10,14 +10,15 @@ export default (props) => {
     <button
       className={clsx('burger-button', className)}
       type="button"
+      id="burger"
       aria-label={title}
       title={title}
       {...extraAttrs}
     >
       <svg
         className="burger-button__svg"
-        width="30"
-        height="30"
+        width="35"
+        height="35"
         viewBox="0 0 100 100"
       >
         <path

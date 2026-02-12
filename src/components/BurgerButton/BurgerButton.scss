@@ -1,15 +1,18 @@
 .burger-button {
   @include flex-center(true);
-  @include square(44px);
+  @include square(48px);
 
+  position: relative;
+  z-index: 1001;
   padding: 0;
-  background-color: var(--color-black);
-  border: var(--border-width-m) solid var(--color-black);
-  border-radius: var(--border-radius-xs);
+  border: none;
+  background-color: var(--color-accent);
+  color: var(--color-dark);
+  border-radius: 50%;
+  transition-duration: var(--transition-duration);
 
   @include hover {
-    background-color: var(--color-accent);
-    border-color: transparent;
+    scale: (1.1);
   }
 
   &.is-active {
@@ -36,7 +39,7 @@
       stroke-dasharray var(--transition-duration) cubic-bezier(0.4, 0, 0.2, 1),
       stroke-dashoffset var(--transition-duration) cubic-bezier(0.4, 0, 0.2, 1);
     fill: none;
-    stroke: var(--color-white);
+    stroke: var(--color-dark);
     stroke-width: 6;
     stroke-linecap: round;
     stroke-dasharray: 60 207;

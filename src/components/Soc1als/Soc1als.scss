@@ -1,0 +1,52 @@
+.soc1als {
+  &__list {
+    display: flex;
+    align-items: center;
+    column-gap: 10px;
+  }
+
+  &--modal {
+    .soc1als__list {
+      flex-direction: column;
+      row-gap: 10px;
+    }
+  }
+
+  &__item {
+    @include flex-center;
+  }
+
+  &__link {
+    @include flex-center(true);
+    @include square(var(--header-button-height));
+
+    padding: 6px;
+    color: var(--color-dark);
+    background-color: var(--color-accent);
+    border-radius: 50%;
+    border: 1px solid var(--color-accent);
+
+    @include hover {
+      color: var(--color-accent);
+      background-color: var(--color-dark);
+      border-color: currentColor;
+    }
+
+    svg {
+      fill: currentColor;
+      stroke: none;
+    }
+
+    &--text {
+      width: 200px;
+      height: var(--header-button-height);
+      border-radius: calc(var(--header-button-height) / 2);
+      column-gap: 10px;
+      font-weight: 700;
+
+      svg {
+        width: auto;
+      }
+    }
+  }
+}

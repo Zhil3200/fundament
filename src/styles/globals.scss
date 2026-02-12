@@ -30,7 +30,8 @@ h1,
 .h1 {
   @include fluid-text(58, 30);
   text-transform: uppercase;
-  line-height: 1;
+  line-height: 1.2;
+  font-weight: 800;
 }
 
 h2,

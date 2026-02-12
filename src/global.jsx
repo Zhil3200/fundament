@@ -21,7 +21,8 @@ export default (props) => {
         <link rel="icon" type="image/png" sizes="16x16" href={favicon16} />
         <link rel="manifest" href={manifest} />
       </Head>
-      <Header url={url} />
+
+      <Header />
       <Content>{children}</Content>
       <Footer />
     </>
